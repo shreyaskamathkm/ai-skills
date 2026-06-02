@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **File Contents:**
 > 1. **The 12 Rules:** Mandates for surgical, simple, and goal-driven development.
-> 2. **Bootstrap Templates:** Found at the bottom of this file. **Persistence Mandate (Rule 10):** If `MEMORY.md` does not exist, create it immediately using the templates provided below.
+> 2. **Bootstrap Templates:** **Persistence Mandate (Rule 10):** If `MEMORY.md` does not exist, create it immediately using `@.claude/rules/create_memory.md`.
 
 These rules apply to every task in this project unless explicitly overridden.
 **Bias:** Caution over speed on non-trivial work. Use judgment on trivial tasks.
@@ -58,8 +58,8 @@ These rules apply to every task in this project unless explicitly overridden.
 
 ### Rule 10 — Checkpoint & Persistence
 *   Stop and summarize what has been accomplished, what has been verified, and what remains.
-*   **Persistence Mandate:** If `MEMORY.md` does not exist in the project root, create it immediately using the **Templates** section at the bottom of this file.
-*   Read `MEMORY.md` at the start of every session. Update it after every significant checkpoint or architectural decision.
+*   **Persistence Mandate:** Ensure `MEMORY.md` exists and is updated after every significant checkpoint or architectural decision (see `@.claude/rules/protocol.md`).
+*   Read `MEMORY.md` at the start of every session.
 
 ### Rule 11 — Match the Codebase's Conventions, Even if You Disagree
 *   Conformance and consistency inside the codebase are always more valuable than individual "taste."
@@ -68,60 +68,4 @@ These rules apply to every task in this project unless explicitly overridden.
 ### Rule 12 — Fail Loud
 *   A task is **NOT** "completed" if any step, check, or edge-case was silently skipped or ignored.
 *   "Tests pass" is **NOT** true if any tests were disabled, bypassed, or mocked incorrectly to hide failures.
-*   Log all failed attempts and "doom loops" in the **Failure Log** section of `MEMORY.md`.
-
----
-
-## Bootstrap Templates (Create `MEMORY.md` from here)
-
-### MEMORY.md Template
-```markdown
-# MEMORY.md — Persistent Project Context Notebook
-
-> [!IMPORTANT]
-> **Instructions for the AI Agent:**
-> 1. **Read on Session Start:** Read this file completely to absorb project history, active tasks, and core invariants.
-> 2. **Update on Checkpoints:** Update this notebook immediately after completing any significant checkpoint or changing task status.
-> 3. **Document Conflict Resolution:** When conflicting patterns are identified, document the resolution in the "Core Invariant Decisions" section.
-
----
-
-## 1. Project Context & Purpose
-*   **Project Name:** [Insert Project Name]
-*   **Description:** [Short description of core objectives]
-*   **Key Users/Clients:** [Who uses this product]
-
----
-
-## 2. Tech Stack & Invariants
-*   **Languages:** [e.g., TypeScript, Python]
-*   **Frameworks:** [e.g., React, FastAPI]
-*   **Core Invariants:** [e.g., "Always use functional components"]
-
----
-
-## 3. Core Invariant Decisions
-| Date | Decision / Chosen Pattern | Alternative/Rejected Pattern | Context & Rationale |
-| :--- | :--- | :--- | :--- |
-| [Date] | [Chosen pattern] | [Alternative pattern] | [Rationale] |
-
----
-
-## 4. Current State & Active Tasks
-- `[ ]` **Phase 1: Foundation**
-  - `[ ]` Task 1.1: [Task title]
-
----
-
-## 5. Failure Log & Rejected Approaches
-*Record failed attempts here to prevent "doom loops" (Rule 6/12).*
-
-| Date | Task | Approach Attempted | Error/Failure Symptom | Root Cause & Lesson |
-| :--- | :--- | :--- | :--- | :--- |
-| [Date] | [Task] | [Approach] | [Error Message] | [Root Cause] |
-
----
-
-## 6. Rules of Thumb
-*   *Convention 1:* [e.g., "Always use async/await for DB calls"]
-```
+*   Log all failed attempts and "doom loops" in the **Failure Log** section of `MEMORY.md` at the project root.

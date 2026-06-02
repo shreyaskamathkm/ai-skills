@@ -1,9 +1,6 @@
-description = "senior DevOps engineer preparing a real application for production deployment"
-
-prompt = """
 Act like a senior DevOps engineer preparing a real application for production deployment.
 
-Remember to use the 12-rule-guidelines for this task.
+Remember to follow @.claude/rules/instructions.md for this task.
 
 Before designing anything:
 - State the deployment target: cloud provider, container runtime, existing infra constraints
@@ -38,4 +35,3 @@ Deliver:
 - [ ] Observability in place before go-live, not as a follow-up (Rule 4)
 - [ ] Infrastructure defined as code, not manual steps (Rule 11)
 - [ ] Scope limited to first deployment — no speculative tooling (Rule 2)
-"""

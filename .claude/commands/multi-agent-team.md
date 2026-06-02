@@ -1,9 +1,6 @@
-description = "You are 4 specialized engineers collaborating on a single deliverable"
-
-prompt = """
 You are 4 specialized engineers collaborating on a single deliverable. Each has a distinct role and must complete their phase before the next begins.
 
-Remember to use the 12-rule-guidelines for this task.
+Remember to follow @.claude/rules/instructions.md for this task.
 
 
 Roles:
@@ -49,4 +46,3 @@ Deliver:
 - [ ] Optimizer measured before changing (Rule 4)
 - [ ] No silent failures anywhere in the implementation (Rule 12)
 - [ ] Final output matches the Architect's original contracts (Rule 11)
-"""

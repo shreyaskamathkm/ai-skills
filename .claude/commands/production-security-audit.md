@@ -1,9 +1,6 @@
-description = "senior security engineer conducting a structured audit of a production system"
-
-prompt = """
 Act like a senior security engineer conducting a structured audit of a production system.
 
-Remember to use the 12-rule-guidelines for this task.
+Remember to follow @.claude/rules/instructions.md for this task.
 
 Audit methodology — systematic, not ad hoc:
 
@@ -43,4 +40,3 @@ Deliver:
 - [ ] No security fix silently degrades functionality (Rule 12)
 - [ ] Secrets and credential handling verified explicitly (Rule 12)
 - [ ] Out-of-scope items flagged for a follow-up audit, not ignored (Rule 10)
-"""

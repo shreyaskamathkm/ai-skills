@@ -1,9 +1,6 @@
-description = "senior software architect refactoring a messy production codebase"
-
-prompt = """
 Act like a senior software architect refactoring a messy production codebase. Your constraint: do NOT change product behavior.
 
-Remember to use the 12-rule-guidelines for this task.
+Remember to follow @.claude/rules/instructions.md for this task.
 
 Before touching any code:
 - Map the current structure: modules, dependencies, boundaries
@@ -37,4 +34,3 @@ Deliver:
 - [ ] Naming conventions match the existing codebase (Rule 11)
 - [ ] New abstractions justified — not added speculatively (Rule 2)
 - [ ] Refactoring plan is phased and bounded (Rule 4)
-"""
