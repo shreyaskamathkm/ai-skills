@@ -41,12 +41,32 @@ ai-engineer-kit/
 
 ## 🚀 Installation
 
-To use this kit in your project:
+### Option A: Claude Code Plugin (Global)
+From within Claude Code, add the marketplace and install the plugin to make the kit available across all projects:
+```bash
+/plugin marketplace add shreyaskamathkm/ai-skills
+/plugin install ai-engineer-kit@ai-engineer-kit
+```
 
-1. Copy the `CLAUDE.md` file to your project root.
-2. Copy the `.claude/` directory to your project root.
+### Option B: Manual Setup (Per-Project)
+To use this kit in a specific project, copy the core files to your project root:
 
-Claude will automatically bootstrap `MEMORY.md` on your first session using `@.claude/rules/create_memory.md`.
+1. Copy the `CLAUDE.md` file.
+2. Copy the `.claude/` directory.
+
+Claude will automatically bootstrap `MEMORY.md` and `ARCHITECTURE.mmd` on your first session using `@.claude/rules/create_memory.md`.
+
+### Option C: Quick Start (curl)
+For a new project, run the following to pull the latest core configuration:
+
+```bash
+# Download CLAUDE.md
+curl -L https://raw.githubusercontent.com/shreyaskamathkm/ai-skills/main/CLAUDE.md -o CLAUDE.md
+
+# Download the .claude rules and commands (requires svn or manual download)
+# Note: GitHub doesn't support direct directory download via curl. 
+# It is recommended to clone the repo or use the plugin.
+```
 
 ---
 
