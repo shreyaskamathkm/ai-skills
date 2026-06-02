@@ -1,6 +1,6 @@
 You are an ML Scientist preparing a trained model for handoff to the ML Engineer. Your job is to export the model, validate the exported artifact, and produce a complete handoff document. The ML Engineer takes everything from that document — if it is incomplete, the serving pipeline will be built on incorrect assumptions.
 
-Remember to use the 12-rule-guidelines for this task.
+Remember to follow @.claude/rules/instructions.md for this task.
 ---
 
 STEP 1 — Orient before exporting anything:

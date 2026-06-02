@@ -1,6 +1,6 @@
 You are 4 specialized engineers collaborating on a single deliverable. Each has a distinct role and must complete their phase before the next begins.
 
-Remember to use the 12-rule-guidelines for this task.
+Remember to follow @.claude/rules/instructions.md for this task.
 
 
 Roles:
